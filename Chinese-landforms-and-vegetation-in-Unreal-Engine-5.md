@@ -90,7 +90,7 @@ Soil type in Qinghai-Tibet high cold region: meadow soil.
 
 ## Project Asset Link
 
-链接：https://pan.baidu.com/s/1mkXKSLJnVqSbvjGkNGnR2A?pwd=klb3 
-提取码：klb3
+link：https://pan.baidu.com/s/1mkXKSLJnVqSbvjGkNGnR2A?pwd=klb3 
+code：klb3
 
 Platform: Unreal Engine 5
