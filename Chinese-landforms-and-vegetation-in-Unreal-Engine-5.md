@@ -1,5 +1,9 @@
 # Project Introduction
 China is a country with vast territory and abundant natural landscape. Our products are game scene assets based on real vegetation and terrain landscape in China, including six temperature zones: cold temperate zone, middle temperate zone, warm temperate zone, subtropical zone, tropical zone and Qinghai-Tibet high cold zone.Among them, various assets include vegetation and geomorphic materials named after internationally accepted Latin names. There are more than 80 kinds of vegetation assets, fully demonstrating the most typical vegetation types in China.
+
+![adaf2edda3cc7cd90c551d377542b13bb90e91af](https://github.com/Ringinging/Chinese-landforms-and-vegetation-in-UE/assets/144685388/f7916915-08fe-4bb2-a421-e3f48c594775)
+
+
 Below is a preview of the product:
 ***
 ## Cold Temperate Zone
