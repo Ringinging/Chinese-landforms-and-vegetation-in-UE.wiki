@@ -65,7 +65,7 @@ Subtropical soil type: red soil.
 ## Tropical Zone
 <img width="1278" alt="图片2" src="https://github.com/Ringinging/Chinese-landforms-and-vegetation-in-UE/assets/144685388/4e2d8089-4ebe-4536-b10f-d30e2ef5fa78">
 
-Tropical: China's Leizhou Peninsula, Hainan Island, southern Yunnan Province and southern Taiwan province are all under tropical climate control
+Tropical: China's Leizhou Peninsula, Hainan Island, southern Yunnan Province and southern Taiwan province are all under tropical climate control.
 
 The tropical temperature is higher throughout the year, the annual average temperature is greater than 16 degrees Celsius, the four seasons are not obvious, and the daily temperature change is greater than the annual temperature change. Due to differences in surface and precipitation, tropical climates reflect different characteristics, with relatively hot and cool seasons or rainy and dry seasons. The vegetation type is typical of tropical rainforest.
 
@@ -80,7 +80,7 @@ Tropical soil type: lateritic.
 ## Qinghai-Tibet High Cold Zone
 <img width="1277" alt="图片6" src="https://github.com/Ringinging/Chinese-landforms-and-vegetation-in-UE/assets/144685388/4fff45c0-5a88-406f-9a70-8f1ec295daa8">
 
-Qinghai-tibet alpine region: Kunlun Mountains - Altun Mountains - Qilian Mountains, south to the Himalayas, east Hengduan Mountains, west to the border
+Qinghai-tibet alpine region: Kunlun Mountains - Altun Mountains - Qilian Mountains, south to the Himalayas, east Hengduan Mountains, west to the border.
 
 The Qinghai-Tibet high cold region is one of the three natural geographical divisions in China, and it is in the first step of China's topography. The Qinghai-Tibet alpine region has a high altitude and is known as the third level of the earth and the roof of the world. The climate changes gradually from warm and humid in the east to cold and arid in the northwest, and the vegetation also changes successively in forest zone, meadow area, grassland area and desert zone.
 
